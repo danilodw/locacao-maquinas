@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VEND — Locação e Insumos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar no-print">
+    <button class="iconbtn" id="backBtn" title="Voltar" aria-label="Voltar">←</button>
+    <h1 class="title" id="screenTitle">Máquinas Vend</h1>
+    <button class="iconbtn" id="cartBtn" title="Carrinho" aria-label="Carrinho">
+      🛒 <span class="badge" id="cartBadge">0</span>
+    </button>
+  </header>
+
+  <main class="content" id="view"></main>
+
+  <nav class="bottomnav no-print">
+    <button class="tab active" data-route="machines">Máquinas</button>
+    <button class="tab" data-route="supplies">Insumos</button>
+    <button class="tab" data-route="cart">Carrinho</button>
+    <button class="tab" data-route="contract">Contrato</button>
+  </nav>
+
+  <!-- Modal simples -->
+  <div class="modalBackdrop hidden no-print" id="modalBackdrop">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modalHead">
+        <h2 class="modalTitle" id="modalTitle">Adicionar</h2>
+        <button class="iconbtn" id="modalClose" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modalBody" id="modalBody"></div>
+      <div class="modalFoot">
+        <button class="btn ghost" id="modalCancel">Cancelar</button>
+        <button class="btn" id="modalOk">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+<!-- Geração de Word (.docx) no navegador -->
+<script src="https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.iife.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
